@@ -7,6 +7,10 @@ Screenshots:
 - `screenshots/fullpage.png`
 - `screenshots/fullpage2.png`
 
+Preview images:
+
+![screenshot2](screenshots/fullpage2.png)
+
 How to run:
 
 ```bash
