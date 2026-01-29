@@ -1,15 +1,13 @@
+/*
+  NOTE: Repository updates applied on 2026-01-29 —
+  - HTML title changed to `tailwind-react-design-02`
+  - Navbar and page background unified to `bg-slate-900`
+  - Section backgrounds and text colors updated for contrast
+  - `Front-End Development` heading set to blue
+  - The words "HTML, CSS, JavaScript" set to black
+*/
 import { useRef, useEffect } from 'react'
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-  CardAction,
-} from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Badge } from "@/components/ui/badge"
 
 function App() {
   const mobileMenuRef = useRef(null)
@@ -155,69 +153,124 @@ function App() {
         </div>
       </nav>
 
-      {/* shadcn/ui Card test 
-    <div className="mx-auto px-4 py-5">
-    <Card className="relative mx-auto w-full max-w-sm pt-0 bg-blue-500 text-black">
-      <div className="absolute inset-0 z-30 aspect-video bg-black/35" />
-      <img
-        src="src/assets/zen2.png"
-        alt="Event cover"
-        className="relative z-20 aspect-video w-full object-cover brightness-60 grayscale dark:brightness-40"
-      />
-      <CardHeader>
-        <CardAction>
-          <Badge variant="secondary">Featured</Badge>
-        </CardAction>
-        <CardTitle>Design systems meetup</CardTitle>
-        <CardDescription>
-          A practical talk on component APIs, accessibility, and shipping
-          faster.
-        </CardDescription>
-      </CardHeader>
-      <CardFooter>
-        <Button className="w-full">View Event</Button>
-      </CardFooter>
-    </Card>
-  
-    </div>
+      {/* Example card removed for clarity. Re-add from shadcn/ui when needed. */}
 
-       */}
-
+{/* START WRAPPER: This controls the background for the whole page */}
+<div className="bg-slate-900">
 
       <div id="agenda">
-        <div className="mt-16 text-center">
-          <h2 className="text-2xl  md:text-4xl font-bold dark:text-white">What You Will Learn</h2>
-          <p className="text-gray-500 text-lg mt-4 mb-8 dark:text-gray-400 ">Topics that will be covered in this webinar</p>
+
+             
+
+        <div className="bg-slate-900 text-slate-200 py-6 sm:py-8 lg:py-12">
+          {/* 1. The Container: Centers the content and limits width */}
+          <div className="mx-auto max-w-screen-xl px-4 md:px-8">
+
+            {/* 2. The Grid: Splits into 2 columns on desktop (lg) */}
+            <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-24">
+
+              {/* COLUMN 1: Image */}
+              <div className="mb-8 lg:mb-0">
+                <div className="overflow-hidden rounded-xl bg-gray-200 shadow-xl">
+                  <img
+                    src="src/assets/freepik3.jpg"
+                    alt="Feature Description"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* COLUMN 2: Text */}
+              <div className="max-w-xl">
+                <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-pink-500">
+
+                  {/* SVG Icon Here */}
+
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="h-6 w-6 text-white">
+            <path strokeLinecap="round" strokeLinejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" />
+          </svg>
+                </span>
+
+                <div className="mt-6">
+                  <h2 className="text-3xl font-bold tracking-tight text-slate-100">
+                    Next Feature Title
+                  </h2>
+                  <p className="mt-4 text-lg text-slate-300">
+                    Describe your next feature here. Using text-gray-600/900 ensures high
+                    readability against the light slate background.
+                  </p>
+                  <div className="mt-6">
+                    <a className="inline-flex rounded-lg bg-pink-600 px-4 py-1.5 text-base font-semibold text-white shadow-sm hover:bg-pink-700" href="#">
+                      Explore Feature
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
         </div>
 
-        <div className="flex flex-wrap justify-center mx-auto py-8 px-4 md:mb-16">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            <div className="w-full sm:w-80 mb-4 rounded-lg bg-white shadow-lg ring-2 ring-transparent transition-colors hover:bg-blue-100 ">
-              <img className="rounded-t-lg w-full h-48 sm:h-64 object-fill" src="src/assets/freepik.jpg" alt="" />
+        <div className="bg-slate-900 text-slate-200 py-6 sm:py-8 lg:py-12">
+  {/* 1. The Container */}
+  <div className="mx-auto max-w-screen-xl px-4 md:px-8">
+
+    {/* 2. The Grid */}
+    <div className="lg:grid lg:grid-cols-2 lg:items-center lg:gap-24">
+
+      {/* NEW COLUMN 1: Text (Now on the Left) */}
+      <div className="max-w-xl">
+        <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-pink-500">
+          {/* SVG Icon Here */}
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth="1.5" stroke="currentColor" className="h-6 w-6 text-white">
+            <path strokeLinecap="round" strokeLinejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" />
+          </svg>
+        </span>
+
+        <div className="mt-6">
+          <h2 className="text-3xl font-bold tracking-tight text-slate-100">
+            Next Feature Title
+          </h2>
+          <p className="mt-4 text-lg text-slate-300">
+            Describe your next feature here. Using text-gray-600/900 ensures high
+            readability against the light slate background.
+          </p>
+          <div className="mt-6">
+            <a className="inline-flex rounded-lg bg-pink-600 px-4 py-1.5 text-base font-semibold text-white shadow-sm hover:bg-pink-700" href="#">
+              Explore Feature
+            </a>
+          </div>
+        </div>
+      </div>
+
+      {/* NEW COLUMN 2: Image (Now on the Right) */}
+      <div className="mt-12 lg:mt-0">
+        <div className="overflow-hidden rounded-xl bg-gray-200 shadow-xl">
+          <img
+            src="src/assets/freepik2.jpg"
+            alt="Feature Description"
+            className="h-full w-full object-cover"
+          />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+        <div className="bg-slate-900 text-slate-200 py-6 sm:py-8 lg:py-12">
+          <div className="mx-auto max-w-screen-xl px-4 md:px-8">
+
+            <div className=" justify-items-center-safe mb-4 rounded-lg bg-white shadow-lg ring-2 ring-transparent transition-colors hover:bg-blue-100 ">
+
+
+
               <div className="py-4 px-6">
 
-                <h2 className="hover:cursor-pointer mt-2 text-gray-900 font-bold text-xl sm:text-2xl tracking-tight">Front-End Development</h2>
+                <h2 className="hover:cursor-pointer mt-2 text-blue-400 font-bold text-xl sm:text-2xl tracking-tight">Front-End Development</h2>
 
-                <p className="hover:cursor-pointer py-2 text-gray-600 leading-5">HTML, CSS, JavaScript, and frameworks like React and Vue.js - Learn to craft stunning user interfaces and create responsive websites that leave a lasting impression.</p>
-              </div>
-            </div>
-
-
-            <div className="w-full sm:w-80 mb-4 rounded-lg bg-white shadow-lg ring-2 ring-transparent transition-colors hover:bg-blue-100 ">
-              <img className="rounded-t-lg w-full h-48 sm:h-64 object-cover" src="src/assets/freepik2.jpg" alt="" />
-              <div className="py-4 px-6">
-                <h2 className="hover:cursor-pointer mt-2 text-gray-900 font-bold text-xl sm:text-2xl tracking-tight">Back-End Development</h2>
-                <p className="hover:cursor-pointer py-2 text-gray-600 leading-5">Node.js, Python, MongoDB, MySQL, Express.js, and Django - Discover the magic of server-side programming and build scalable web applications.</p>
-              </div>
-            </div>
-
-
-            <div className="w-full sm:w-80 mb-4 rounded-lg bg-white shadow-lg ring-2 ring-transparent transition-colors hover:bg-blue-100 ">
-              <img className="rounded-t-lg w-full h-48 sm:h-64 object-cover" src="src/assets/freepik3.jpg" alt="" />
-              <div className="py-4 px-6">
-                <h2 className="hover:cursor-pointer mt-2 text-gray-900 font-bold text-xl sm:text-2xl tracking-tight">Becoming a Full-Stack Developer</h2>
-                <p className="hover:cursor-pointer py-2 text-gray-600 leading-5">Front-end to back-end, APIs, development tools, and optimization - Elevate your coding skills and become a versatile web development maestro.</p>
+                <p className="hover:cursor-pointer py-2 text-slate-300 leading-5"><span className="text-black">HTML, CSS, JavaScript</span>, and frameworks like React and Vue.js - Learn to craft stunning user interfaces and create responsive websites that leave a lasting impression.</p>
               </div>
             </div>
 
@@ -227,7 +280,7 @@ function App() {
 
 
 
-      <div className="bg-slate-100 py-6 sm:py-8 lg:py-12">
+      <div className="bg-slate-900 text-slate-200 py-6 sm:py-8 lg:py-12">
         <div className="mx-auto max-w-screen-xl px-4 md:px-8">
 
           <div className="grid grid-cols-2 gap-4 md:grid-cols-4 lg:gap-8">
@@ -262,16 +315,14 @@ function App() {
 
 
 
-
-
-      <div id="review" className="bg-white py-6 sm:py-8 lg:py-12">
+      <div id="review" className="bg-slate-900 text-slate-200 py-6 sm:py-8 lg:py-12">
         <div className="mx-auto max-w-screen-xl px-4 md:px-8 md:mt-16 md:mb-16">
-          <h2 className="mb-16 text-center text-2xl font-bold text-gray-800 md:mb-12 lg:text-3xl">What others say about us</h2>
+          <h2 className="mb-16 text-center text-2xl font-bold text-slate-100 md:mb-12 lg:text-3xl">What others say about us</h2>
 
           <div className="grid gap-y-10 sm:grid-cols-2 sm:gap-y-12 lg:grid-cols-3 lg:divide-x">
 
             <div className="flex flex-col items-center gap-4 sm:px-4 md:gap-6 lg:px-8">
-              <div className="text-center text-gray-600">“The webinar on web development conducted by John was exceptional. He explained complex concepts in a simple and engaging manner. I learned a lot and feel more confident in my web development skills now.”</div>
+              <div className="text-center text-slate-300">“The webinar on web development conducted by John was exceptional. He explained complex concepts in a simple and engaging manner. I learned a lot and feel more confident in my web development skills now.”</div>
 
               <div className="flex flex-col items-center gap-2 sm:flex-row md:gap-3">
                 <div className="h-12 w-12 overflow-hidden rounded-full bg-gray-100 shadow-lg md:h-14 md:w-14">
@@ -280,7 +331,7 @@ function App() {
 
                 <div>
                   <div className="text-center text-sm font-bold text-indigo-500 sm:text-left md:text-base">Sarah Thompson</div>
-                  <p className="text-center text-sm text-gray-500 sm:text-left md:text-sm">Lead Developer / TechPro Solutions</p>
+                  <p className="text-center text-sm text-slate-300 sm:text-left md:text-sm">Lead Developer / TechPro Solutions</p>
                 </div>
               </div>
             </div>
@@ -288,7 +339,7 @@ function App() {
 
 
             <div className="flex flex-col items-center gap-4 sm:px-4 md:gap-6 lg:px-8 ">
-              <div className="text-center text-gray-600">“I thoroughly enjoyed the webinar hosted by Michael. His expertise in web development is evident, and he shared valuable insights and tips. It was a great learning experience, and I would highly recommend it to others.”</div>
+              <div className="text-center text-slate-300">“I thoroughly enjoyed the webinar hosted by Michael. His expertise in web development is evident, and he shared valuable insights and tips. It was a great learning experience, and I would highly recommend it to others.”</div>
 
               <div className="flex flex-col items-center gap-2 sm:flex-row md:gap-3">
                 <div className="h-12 w-12 overflow-hidden rounded-full bg-gray-100 shadow-lg md:h-14 md:w-14">
@@ -297,7 +348,7 @@ function App() {
 
                 <div>
                   <div className="text-center text-sm font-bold text-indigo-500 sm:text-left md:text-base">Kate Berg</div>
-                  <p className="text-center text-sm text-gray-500 sm:text-left md:text-sm">Chief Technology Officer / InnovateX</p>
+                  <p className="text-center text-sm text-slate-300 sm:text-left md:text-sm">Chief Technology Officer / InnovateX</p>
                 </div>
               </div>
             </div>
@@ -305,7 +356,7 @@ function App() {
 
 
             <div className="flex flex-col items-center gap-4 sm:px-4 md:gap-6 lg:px-8">
-              <div className="text-center text-gray-600">Attending Emily's webinar on web development was a game-changer for me. His knowledge and passion for the subject were inspiring. The practical examples and hands-on helped me improve my coding skills.”</div>
+              <div className="text-center text-slate-300">Attending Emily's webinar on web development was a game-changer for me. His knowledge and passion for the subject were inspiring. The practical examples and hands-on helped me improve my coding skills.”</div>
 
               <div className="flex flex-col items-center gap-2 sm:flex-row md:gap-3">
                 <div className="h-12 w-12 overflow-hidden rounded-full bg-gray-100 shadow-lg md:h-14 md:w-14">
@@ -314,13 +365,15 @@ function App() {
 
                 <div>
                   <div className="text-center text-sm font-bold text-indigo-500 sm:text-left md:text-base">Greg Jackson</div>
-                  <p className="text-center text-sm text-gray-500 sm:text-left md:text-sm">Frontend Developer / CodeCrafters</p>
+                  <p className="text-center text-sm text-slate-300 sm:text-left md:text-sm">Frontend Developer / CodeCrafters</p>
                 </div>
               </div>
             </div>
 
           </div>
         </div>
+      </div>
+
       </div>
 
       {/* Footer */}
@@ -361,9 +414,9 @@ function App() {
             </div>
           </div>
           <div className="mt-12 border-t border-slate-700/50 pt-8 flex flex-col items-center justify-between gap-4 sm:flex-row">
-            <p className="text-sm text-slate-500">© {new Date().getFullYear()} Your Company. All rights reserved.</p>
+            <p className="text-sm text-slate-300">© {new Date().getFullYear()} Your Company. All rights reserved.</p>
             <div className="flex gap-6">
-              <a href="#" className="text-slate-500 hover:text-white" aria-label="Twitter">
+              <a href="#" className="text-slate-300 hover:text-white" aria-label="Twitter">
                 <svg className="size-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></svg>
               </a>
               <a href="#" className="text-slate-500 hover:text-white" aria-label="GitHub">

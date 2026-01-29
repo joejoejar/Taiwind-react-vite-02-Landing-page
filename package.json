@@ -1,5 +1,5 @@
 {
-  "name": "tailwind-cursor-project",
+  "name": "taiwind-react-vite-02-landing-page",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -29,6 +29,7 @@
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
     "postcss": "^8.5.6",
+    "puppeteer": "^24.36.1",
     "tailwindcss": "^3.4.19",
     "vite": "^7.2.4"
   }
